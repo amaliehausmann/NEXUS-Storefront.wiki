@@ -75,8 +75,8 @@
     Create dom element for navigation links
 
 ## BasketInteraction
-   Dependencies: User interaction.
-   When clicked call GetBasketData
+    Dependencies: User interaction.
+    When clicked call GetBasketData
 
 ## GetBasketData
     Dependencies: Local storage
