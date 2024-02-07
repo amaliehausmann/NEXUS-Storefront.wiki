@@ -73,7 +73,17 @@
 ## BuildMenu
     Dependencies: Category data, dom element to build in.
     Create dom element for navigation links
-
+    Sort categories into different themes
+    themes include:
+    Electronics: smartphones and laptops
+    Beauty: Fragrances and skincare
+    Groceries
+    Home: Home Decoration, Furniture and Lighting
+    Women's clothing: Tops, womens-dresses, womens-shoes, womens-watches, 
+    womens-bags, womens-jewellery and sunglasses
+    Men's clothing: Mens-shirts, mens-shoes and mens-watches
+    Vehicles:  Automotive and motorcycle
+    
 ## BasketInteraction
     Dependencies: User interaction.
     When clicked call GetBasketData
